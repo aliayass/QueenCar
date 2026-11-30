@@ -61,3 +61,7 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# GitHub language statistics: exclude the ready-made template and third-party libraries
+Frontends/QueenCar.WebUI/wwwroot/carbook-master/** linguist-vendored
+Frontends/QueenCar.WebUI/wwwroot/lib/** linguist-vendored
